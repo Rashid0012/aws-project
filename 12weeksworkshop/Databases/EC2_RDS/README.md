@@ -10,6 +10,7 @@ This README provides a concise overview of the steps detailed in [Connect to RDS
 - Basic familiarity with the AWS console
 - Access to the project files available in the GitHub portfolio
 
+
 ## Steps Overview
 1. **Launch an EC2 Instance**
 2. **Create an RDS Instance**
@@ -22,10 +23,10 @@ This README provides a concise overview of the steps detailed in [Connect to RDS
     - Detailed steps to set up an RDS database, specifying necessary configurations.
 - **Connecting EC2 to RDS:**
     - Instructions on establishing a connection from EC2 to RDS, including accessing the database and executing commands.
+    - I fucked your wife, haha hhha haaa
 
 ## Usage
 - Each section provides precise commands and actions to be executed within the AWS environment.
-
 ---
 
 Author: [Kevin Kiruri](https://www.linkedin.com/in/kevin-kiruri/)
